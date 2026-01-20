@@ -1,0 +1,29 @@
+*{
+    font-size: 30px;
+    font-weight: 500;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/*External CSS*/
+h3{
+    color:chartreuse;
+}
+
+
+h4{
+ color:chocolate;
+}
+
+.myclass{
+    color:bisque;
+}
+
+#myid{
+    color: brown;
+
+}
+
+h5,p{
+    color:crimson;
+    
+}
